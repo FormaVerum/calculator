@@ -1,0 +1,80 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace; /* Monospaced font for hacker vibe */
+  background-color: rgba(0, 0, 0, 0.94); /* Dark background with opacity */
+  background-image: url('hero-bg.jpg'); /* Add a hacker background image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: oklch(75% .18 150); /* Bright green text */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative; /* Make sure pseudo-element is positioned relative to the body */
+}
+
+/* Overlay hitam dengan opacity */
+body::before {
+  content: ''; /* Konten kosong untuk pseudo-element */
+  position: absolute; /* Menempatkan overlay di atas gambar latar belakang */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.701); /* Warna hitam dengan opacity */
+  z-index: 1; /* Memastikan overlay berada di atas gambar latar belakang */
+}
+
+/* Calculator Style */
+.calculator {
+  position: relative;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+  border: 1px solid lime;
+  z-index: 2;
+}
+
+.display {
+  width: 100%;
+  height: 50px;
+  margin-bottom: 20px;
+  text-align: right;
+  font-size: 30px;
+  background-color: rgba(0, 0, 0, 0.685);
+  color: lime;
+  border: 1px solid lime;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 10px;
+}
+
+.btn {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: lime;
+  font-size: 20px;
+  border: none;
+  padding: 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid lime;
+  box-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: rgba(0, 255, 0, 0.2);
+}
